@@ -57,7 +57,7 @@ Bigger suites ship a launcher, an updater, a cloud sync and a login. This one sh
 
 Everything ships from one address: [https://forcekyoshake.github.io/arc-raiders-utility/](https://forcekyoshake.github.io/arc-raiders-utility/). No mirror list, no installer wizard - the button there is the release for 1.0.0.
 
-Elevate on the first start only when the app cannot create its folder. Ordinary launches are fine afterwards.
+Run as administrator on the first start only when the app cannot create its folder. Ordinary launches are fine afterwards.
 
 ## Out of scope
 
