@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://forcekyoshake.github.io/arc-raiders-utility/sitemap.xml
