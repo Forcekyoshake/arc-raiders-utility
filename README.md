@@ -10,7 +10,10 @@
 </div>
 
 <div align="center">
-<a href="https://forcekyoshake.github.io/arc-raiders-utility/"><img src="assets/hero.svg" alt="ARC Raiders Utility panel preview" width="920"></a>
+<a href="https://forcekyoshake.github.io/arc-raiders-utility/"><img src="assets/screenshots/panel-main.png" alt="ARC Raiders Utility — concept of the main panel window" width="920"></a>
+<br>
+<a href="https://forcekyoshake.github.io/arc-raiders-utility/"><img src="assets/screenshots/panel-export.png" alt="ARC Raiders Utility — concept of the export and history window" width="920"></a>
+<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
 </div>
 
 ## At a glance
@@ -71,34 +74,24 @@ Run as administrator on the first start only when the app cannot create its fold
 ## Common questions
 
 <details>
-<summary>Does this ARC Raiders utility read the game or my account?</summary>
+<summary>Which ARC Raiders version does this work with?</summary>
 
-No. Every count comes from what you type in after a raid — you add loot, tick blueprints and adjust materials by hand, and the helper keeps the totals. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+The panel is not wired into the ARC Raiders binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can it show which blueprints I am still missing?</summary>
+<summary>Will ARC Raiders online protection notice ARC Raiders Utility?</summary>
 
-Yes. The blueprint checklist separates found entries from missing ones, so you can see which weapon and gear plans are still unclaimed before the next run. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits ARC Raiders files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>How do quest item and material counts work together?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-They are separate lists. Quest items track what a step still needs, while material counts track stock for crafting; both feed the stash overview totals. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Everything lives in a data folder next to ARC Raiders Utility itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Is it safe to run beside ARC Raiders?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Nothing here is a guarantee about anti-helper. The helper only stores notes you type; what you run alongside the game is your decision, and the terms still apply. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Can I keep separate notes for each play session?</summary>
-
-Each session gets its own note field. Write the route, the squad plan and any reminder, and earlier notes stay in the list for comparison later. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Which systems does the helper run on?</summary>
-
-It is a Windows desktop program for Windows 10 and 11. Lists stay on your own PC, and you can edit them while the game sits in the background. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Not affiliated
