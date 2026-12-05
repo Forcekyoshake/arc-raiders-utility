@@ -1,7 +1,7 @@
 # Changelog
 
-## 1.0.0 — 2026-12-04
+## 1.0.0 — 2026-12-05
 
-- First public build of ARC Raiders Inventory Helper.
+- First public build of ARC Raiders Utility.
 - Six core features, three-step setup and a compact offline panel.
 - Landing page, documentation and search topics prepared for release.

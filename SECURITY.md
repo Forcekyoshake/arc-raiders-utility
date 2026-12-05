@@ -1,6 +1,6 @@
 # Security
 
-ARC Raiders Inventory Helper is a local, offline utility. It does not collect analytics and does not
+ARC Raiders Utility is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
