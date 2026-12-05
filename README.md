@@ -10,10 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://forcekyoshake.github.io/arc-raiders-utility/"><img src="assets/screenshots/panel-main.png" alt="ARC Raiders Utility — concept of the main panel window" width="920"></a>
-<br>
-<a href="https://forcekyoshake.github.io/arc-raiders-utility/"><img src="assets/screenshots/panel-export.png" alt="ARC Raiders Utility — concept of the export and history window" width="920"></a>
-<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
+<a href="https://forcekyoshake.github.io/arc-raiders-utility/"><img src="assets/hero.svg" alt="ARC Raiders Utility preview banner" width="920"></a>
 </div>
 
 ## At a glance
